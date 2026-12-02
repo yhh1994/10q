@@ -1,5 +1,12 @@
 [
   {
+    "title": "10-Q - TJX (TJX Companies, Inc.)",
+    "ticker": "TJX",
+    "form": "10-Q",
+    "link": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000062/tjx-20261031.htm",
+    "date": "2026-12-01"
+  },
+  {
     "title": "10-Q - WMT (Walmart Inc.)",
     "ticker": "WMT",
     "form": "10-Q",
@@ -18834,13 +18841,6 @@
     "ticker": "CL",
     "form": "10-Q",
     "link": "https://www.sec.gov/Archives/edgar/data/21665/000002166520000007/cl-3312020x10q.htm",
-    "date": "2020-05-01"
-  },
-  {
-    "title": "10-Q - HON (Honeywell International Inc.)",
-    "ticker": "HON",
-    "form": "10-Q",
-    "link": "https://www.sec.gov/Archives/edgar/data/773840/000077384020000025/hon0331202010q.htm",
     "date": "2020-05-01"
   },
   {
