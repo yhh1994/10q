@@ -1,5 +1,12 @@
 [
   {
+    "title": "10-Q - MDT (Medtronic plc)",
+    "ticker": "MDT",
+    "form": "10-Q",
+    "link": "https://www.sec.gov/Archives/edgar/data/1613103/000162828026076741/mdt-20261030.htm",
+    "date": "2026-12-02"
+  },
+  {
     "title": "10-Q - TJX (TJX Companies, Inc.)",
     "ticker": "TJX",
     "form": "10-Q",
@@ -21467,12 +21474,5 @@
     "form": "10-Q",
     "link": "https://www.sec.gov/Archives/edgar/data/60667/000006066718000203/form10q_11022018.htm",
     "date": "2018-12-06"
-  },
-  {
-    "title": "10-Q - TJX (TJX Companies, Inc.)",
-    "ticker": "TJX",
-    "form": "10-Q",
-    "link": "https://www.sec.gov/Archives/edgar/data/109198/000162828018014818/tjx-10qx20181103.htm",
-    "date": "2018-12-04"
   }
 ]
