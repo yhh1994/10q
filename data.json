@@ -1,5 +1,12 @@
 [
   {
+    "title": "10-Q - CRM (Salesforce, Inc.)",
+    "ticker": "CRM",
+    "form": "10-Q",
+    "link": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-20261031.htm",
+    "date": "2026-12-03"
+  },
+  {
     "title": "10-Q - MDT (Medtronic plc)",
     "ticker": "MDT",
     "form": "10-Q",
