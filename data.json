@@ -1,5 +1,12 @@
 [
   {
+    "title": "10-Q - NVDA (NVIDIA Corp)",
+    "ticker": "NVDA",
+    "form": "10-Q",
+    "link": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+    "date": "2026-12-09"
+  },
+  {
     "title": "10-Q - CRM (Salesforce, Inc.)",
     "ticker": "CRM",
     "form": "10-Q",
@@ -20983,13 +20990,6 @@
     "ticker": "CE",
     "form": "10-Q",
     "link": "https://www.sec.gov/Archives/edgar/data/1306830/000130683019000092/ce-10q33119.htm",
-    "date": "2019-04-23"
-  },
-  {
-    "title": "10-Q - NEE (NextEra Energy, Inc.)",
-    "ticker": "NEE",
-    "form": "10-Q",
-    "link": "https://www.sec.gov/Archives/edgar/data/753308/000075330819000118/nee10q1q2019.htm",
     "date": "2019-04-23"
   },
   {
