@@ -1,5 +1,12 @@
 [
   {
+    "title": "10-K - AMAT (Applied Materials, Inc.)",
+    "ticker": "AMAT",
+    "form": "10-K",
+    "link": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
+    "date": "2026-12-11"
+  },
+  {
     "title": "10-Q - NVDA (NVIDIA Corp)",
     "ticker": "NVDA",
     "form": "10-Q",
@@ -17871,13 +17878,6 @@
     "date": "2020-10-27"
   },
   {
-    "title": "10-Q - MSFT (Microsoft Corp)",
-    "ticker": "MSFT",
-    "form": "10-Q",
-    "link": "https://www.sec.gov/Archives/edgar/data/789019/000156459020047996/msft-10q_20200930.htm",
-    "date": "2020-10-27"
-  },
-  {
     "title": "10-Q - PM (Philip Morris International Inc.)",
     "ticker": "PM",
     "form": "10-Q",
@@ -21460,12 +21460,5 @@
     "form": "10-K",
     "link": "https://www.sec.gov/Archives/edgar/data/315189/000104746918007694/a2236950z10-k.htm",
     "date": "2018-12-17"
-  },
-  {
-    "title": "10-K - AMAT (Applied Materials, Inc.)",
-    "ticker": "AMAT",
-    "form": "10-K",
-    "link": "https://www.sec.gov/Archives/edgar/data/6951/000000695118000041/amat1028201810-kq42018.htm",
-    "date": "2018-12-13"
   }
 ]
