@@ -1,5 +1,12 @@
 [
   {
+    "title": "10-Q - ORCL (Oracle Corp)",
+    "ticker": "ORCL",
+    "form": "10-Q",
+    "link": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+    "date": "2026-12-15"
+  },
+  {
     "title": "10-K - AMAT (Applied Materials, Inc.)",
     "ticker": "AMAT",
     "form": "10-K",
@@ -21453,12 +21460,5 @@
     "form": "10-Q",
     "link": "https://www.sec.gov/Archives/edgar/data/1341439/000156459018031113/orcl-10q_20181130.htm",
     "date": "2018-12-19"
-  },
-  {
-    "title": "10-K - DE (Deere & Co)",
-    "ticker": "DE",
-    "form": "10-K",
-    "link": "https://www.sec.gov/Archives/edgar/data/315189/000104746918007694/a2236950z10-k.htm",
-    "date": "2018-12-17"
   }
 ]
