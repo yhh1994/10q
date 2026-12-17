@@ -9940,13 +9940,6 @@
     "date": "2023-10-25"
   },
   {
-    "title": "10-Q - GOOGL (Alphabet Inc.)",
-    "ticker": "GOOGL",
-    "form": "10-Q",
-    "link": "https://www.sec.gov/Archives/edgar/data/1652044/000165204423000094/goog-20230930.htm",
-    "date": "2023-10-25"
-  },
-  {
     "title": "10-Q - TMUS (T-Mobile US, Inc.)",
     "ticker": "TMUS",
     "form": "10-Q",
@@ -12373,13 +12366,6 @@
     "ticker": "BRK-B",
     "form": "10-Q",
     "link": "https://www.sec.gov/Archives/edgar/data/1067983/000095017022022287/brka-20220930.htm",
-    "date": "2022-11-07"
-  },
-  {
-    "title": "10-Q - HIMS (Hims & Hers Health, Inc.)",
-    "ticker": "HIMS",
-    "form": "10-Q",
-    "link": "https://www.sec.gov/Archives/edgar/data/1773751/000177375122000228/hims-20220930.htm",
     "date": "2022-11-07"
   },
   {
