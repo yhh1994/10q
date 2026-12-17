@@ -1,5 +1,19 @@
 [
   {
+    "title": "10-Q - ACN (Accenture plc)",
+    "ticker": "ACN",
+    "form": "10-Q",
+    "link": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000057/acn-20261130.htm",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "10-K - DE (Deere & Co)",
+    "ticker": "DE",
+    "form": "10-K",
+    "link": "https://www.sec.gov/Archives/edgar/data/315189/000110465926138268/de-20261101x10k.htm",
+    "date": "2026-12-17"
+  },
+  {
     "title": "10-K - AVGO (Broadcom Inc.)",
     "ticker": "AVGO",
     "form": "10-K",
